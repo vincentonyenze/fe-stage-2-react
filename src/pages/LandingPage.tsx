@@ -6,7 +6,7 @@ const LandingPage: React.FC = () => {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Navigation */}
-      <nav className="bg-white shadow-sm">
+      <nav className="bg-white border-b border-[#e2e8f0]">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center h-16">
             <div className="flex items-center">
@@ -216,7 +216,7 @@ const LandingPage: React.FC = () => {
               <span className="ml-2 text-xl font-bold">TicketApp</span>
             </div>
             <div className="text-gray-400">
-              © 2024 TicketApp. All rights reserved.
+              © 2025 TicketApp by Vincent. All rights reserved.
             </div>
           </div>
         </div>
